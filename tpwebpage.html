@@ -1,0 +1,29 @@
+<<html>
+<head>
+  <title>My simple Webpage</title>
+  <script>
+    function greetUser() {
+      var name = document.getElementById("nameInput").value;
+      if (name.trim() !== "") {
+        alert("Hello, " + name + "! Welcome to my webpage.");
+      } else {
+        alert("Please enter your name.");
+      }
+    }
+  </script>
+</head>
+<body>
+  <center>
+    <h1>Welcome to My Webpage</h1>
+    <h4>This is a simple webpage</h4>
+    
+    <!-- Name input and button -->
+    <p>
+      <input type="text" id="nameInput" placeholder="Enter your name">
+      <button onclick="greetUser()">Submit</button>
+    </p>
+  </center>
+</body>
+</html>
+
+
